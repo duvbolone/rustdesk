@@ -2829,6 +2829,16 @@ jobs:
               vcpkg-triplet: arm-linux,
               extra_features: ",unix-file-copy-paste",
             }
+          - {
+              arch: aarch64,
+              target: aarch64-unknown-linux-gnu,
+              on: ubuntu-22.04-arm,
+              distro: ubuntu18.04,
+              deb_arch: arm64,
+              sciter_arch: arm64,
+              vcpkg-triplet: arm-linux,
+              extra_features: ",unix-file-copy-paste",
+            }
     steps:
       - name: Export GitHub Actions cache environment variables
         if: ${{ !inputs.upload-artifact }}
